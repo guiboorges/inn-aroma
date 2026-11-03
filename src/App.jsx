@@ -132,6 +132,15 @@ export default function App() {
           {emAromas ? <Aromas /> : emContactos ? <Contactos /> : emClientes ? <Clientes /> : <Home />}
         </Suspense>
       </main>
+
+      <aside className="aviso-conceito" role="note" aria-label="Aviso">
+        <strong>Conceito não oficial.</strong> Proposta feita por iniciativa própria, não encomendada
+        nem aprovada pela INN AROMA. O site oficial é{' '}
+        <a href="https://innaroma.pt" target="_blank" rel="noreferrer">
+          innaroma.pt
+        </a>
+        .
+      </aside>
     </>
   )
 }

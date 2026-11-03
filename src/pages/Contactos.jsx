@@ -64,26 +64,14 @@ export default function Contactos() {
     clearTimeout(pulsoRef.current)
     setEnviado(true)
     alvo.set(1.6) // rajada final
-    const corpo = [
-      mensagem,
-      '',
-      '—',
-      `Nome: ${nome}`,
-      aromaSel ? `Família de aroma preferida: ${aromaSel.nome}` : null,
-    ]
-      .filter(Boolean)
-      .join('\n')
-    const url = `mailto:geral@innaroma.pt?subject=${encodeURIComponent(
-      `Contacto pelo site — ${nome}`,
-    )}&body=${encodeURIComponent(corpo)}`
-    setTimeout(() => {
-      window.location.href = url
-      alvo.set(0.5)
-    }, 900)
+    // Conceito não oficial: a mensagem não é enviada a ninguém.
+    setTimeout(() => alvo.set(0.5), 900)
   }
 
   let dica
-  if (enviado) dica = 'Mensagem no ar. Abrimos o seu email para concluir o envio — obrigado.'
+  if (enviado)
+    dica =
+      'Isto é um conceito: a mensagem não foi enviada. Para falar com a INN AROMA, use innaroma.pt.'
   else if (p < 0.22) dica = 'O difusor está em repouso. Comece a escrever para o acordar.'
   else if (p < 0.72) dica = 'A névoa cresce com a sua mensagem — continue.'
   else dica = 'Tudo pronto. Um clique e a sua mensagem fica no ar.'

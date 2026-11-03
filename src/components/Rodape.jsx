@@ -45,7 +45,7 @@ export default function Rodape() {
           </div>
         </div>
         <div className="rodape-fim">
-          <span>© {new Date().getFullYear()} INN AROMA by AP — Aromas que marcam</span>
+          <span>Conceito de site não oficial · Marca e logótipos © INN AROMA by AP</span>
           <span>Landing page · React + Motion</span>
         </div>
       </div>
